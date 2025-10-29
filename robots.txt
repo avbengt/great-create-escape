@@ -1,0 +1,13 @@
+User-agent: *
+Crawl-delay: 30
+
+Disallow: /cgi-bin/
+Disallow: /images/
+Disallow: /css/
+Disallow: /.htaccess
+Disallow: /php.ini
+Disallow: /phpinfo.php
+Disallow: /404.shtml
+Disallow: /links.html
+Disallow: /services.html
+Disallow: /testimonials.html

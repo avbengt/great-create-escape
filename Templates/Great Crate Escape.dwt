@@ -1,0 +1,114 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<meta name="description" content="A dog walking and pet sitting service in Newington, CT." />
+<meta name="keywords" content="The Great Crate Escape, LLC, Great Crate Escape, The Great Crate Escape Newington, The Great Crate Escape Newington CT, Newington dog sitting, Newington dog walking, Newington pet sitting" />
+
+
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>The Great Crate Escape, LLC</title>
+<!-- TemplateEndEditable -->
+<link href="../css/css.css" rel="stylesheet" type="text/css" />
+</head>
+
+
+<body>
+<div id="wrapper">
+
+	<div id="header-container">
+    	<div id="header"><a href="index.html"><img src="../images/logo.svg" width="225" height="83" border="0" /></a>
+		
+		
+			<!-- TemplateBeginEditable name="page-name" -->
+            
+			<!-- Enter page name below to highlight proper link in navigation when active. -->
+			<div id="">
+            
+			<!-- TemplateEndEditable -->
+                <div id="navigation">
+                  <a href="index.html" class="nav-home">home</a>
+                  <a href="services.html" class="nav-services">services</a>
+                  <a href="pictures.html" class="nav-pictures">pictures</a>
+                  <a href="testimonials.html" class="nav-testimonials">testimonials</a>
+                  <a href="links.html" class="nav-links">links</a>
+                </div>
+            
+            
+            <!-- End page name div -->
+            </div>
+                
+        
+		</div>
+	</div>
+    
+
+    <div id="body-wrapper">
+        <div id="body-container">
+<!-- TemplateBeginEditable name="body" -->
+            <div id="___name___">
+
+
+
+
+
+
+
+
+			</div>
+<!-- TemplateEndEditable -->
+        </div>
+    </div>
+
+
+    <div id="bottom-wrapper">
+        <div id="bottom-container">
+        
+            <div id="services-bottom"><img src="../images/services-text.png" class="header"/><br />
+            <ul>
+                <li>Dog walking</li>
+                <li>Pet sitting</li>
+                <li>Other pet care options may be available upon request.</li>
+            </ul>
+            
+            <br />
+            Please visit the <a href="services.html">services</a> page for more information and pricing.        
+            </div>
+            
+            
+            <div id="contact"><img src="../images/contact-text.png" class="header"/>
+            <br />
+            Contact Christina by phone or e-mail for a meet and greet!
+            
+                <ul>
+                    <li class="phone">(860) 306-7607</li>
+                    <li class="email"><a href="mailto:thegreatcrateescape@yahoo.com">thegreatcrateescape@yahoo.com</a></li>
+                </ul>
+            
+            References are available upon request; please feel free to ask!
+            
+            <br /><br />
+            
+                <ul class="facebook">
+                    <li class="facebook"><a href="http://www.facebook.com/TheGreatCrateEscape" target="_blank">Find me on Facebook!</a></li>
+                </ul>
+            </div>
+        
+        
+            <div id="slogan"></div>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div id="footer-wrapper">
+  <div id="footer">Copyright&copy; 2015 The Great Crate Escape, LLC.</div>
+</div>
+
+
+
+</body>
+</html>

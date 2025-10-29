@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="A dog walking and pet sitting service in Newington, CT." />
+    <meta name="keywords"
+        content="The Great Crate Escape, LLC, Great Crate Escape, The Great Crate Escape Newington, The Great Crate Escape Newington CT, Newington dog sitting, Newington dog walking, Newington pet sitting" />
+
+    <title>The Great Crate Escape, LLC</title>
+
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind-config.js"></script>
+    <!-- Custom Styles -->
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="bg-gce-light-gray text-gce-gray">
+    <!-- Header -->
+    <header class="header-bg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between">
+                <!-- Logo and Hamburger Container -->
+                <div class="flex items-center justify-between lg:mb-0">
+                    <!-- Logo -->
+                    <div>
+                        <a href="index.html" class="block">
+                            <img src="images/logo.svg" alt="The Great Crate Escape, LLC" class="h-20 w-auto" />
+                        </a>
+                    </div>
+
+                    <!-- Hamburger Button -->
+                    <button id="menu-toggle" class="lg:hidden p-2 rounded-lg group focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path class="group-hover:stroke-gce-purple transition-colors" stroke-linecap="square"
+                                stroke-linejoin="square" stroke-width="3" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="relative">
+                    <!-- Desktop Navigation -->
+                    <div class="hidden lg:flex gap-6 items-center">
+                        <a href="index.html" class="nav-link text-gce-purple">Home</a>
+                        <a href="services.html" class="nav-link text-gce-gray hover:text-gce-purple">Services</a>
+                        <a href="pictures.html" class="nav-link text-gce-gray hover:text-gce-purple">Pictures</a>
+                        <a href="testimonials.html"
+                            class="nav-link text-gce-gray hover:text-gce-purple">Testimonials</a>
+                        <a href="links.html" class="nav-link text-gce-gray hover:text-gce-purple">Links</a>
+                        <a href="http://www.facebook.com/TheGreatCrateEscape" target="_blank"
+                            class="nav-link text-gce-gray hover:text-facebook-blue flex items-center">
+                            <svg class="w-6 h-6 self-center" fill="currentColor" viewBox="0 0 24 24"
+                                style="margin-top: -6px;" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Mobile Dropdown Menu -->
+                    <div id="mobile-menu" class="hidden lg:hidden">
+                        <div class="mobile-menu-content">
+                            <a href="index.html"
+                                class="block px-4 py-3 text-gce-gray hover:text-gce-purple nav-link">Home</a>
+                            <a href="services.html"
+                                class="block px-4 py-3 text-gce-gray hover:text-gce-purple nav-link">Services</a>
+                            <a href="pictures.html"
+                                class="block px-4 py-3 text-gce-gray hover:text-gce-purple nav-link">Pictures</a>
+                            <a href="testimonials.html"
+                                class="block px-4 py-3 text-gce-gray hover:text-gce-purple nav-link">Testimonials</a>
+                            <a href="links.html"
+                                class="block px-4 py-3 text-gce-gray hover:text-gce-purple nav-link">Links</a>
+                            <a href="http://www.facebook.com/TheGreatCrateEscape" target="_blank"
+                                class="block px-4 py-3 text-gce-gray hover:text-facebook-blue nav-link flex items-center gap-2">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" style="margin-top: -6px;"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <div class="mb-12 mt-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-8 items-start">
+                    <!-- Hero Image -->
+                    <div class="md:col-span-2 flex justify-center order-2 md:order-1">
+                        <img src="images/hero.png" alt="Pet care services" class="h-auto max-w-full" />
+                    </div>
+
+                    <!-- Welcome Content -->
+                    <div class="md:col-span-3 order-1 md:order-2">
+                        <h2 class="text-3xl md:text-4xl mb-6 font-soolidium">
+                            <span class="text-xl block mb-2">Welcome to</span>
+                            The Great Crate Escape!
+                        </h2>
+
+                        <div class="space-y-6">
+                            <p class="text-gce-gray">
+                                The Great Crate Escape, LLC is a Newington-based dog walking and pet sitting service
+                                that provides loving care for your pets.
+                            </p>
+
+                            <p class="text-gce-gray">
+                                If you're a busy pet owner, we can help you get your afternoons and lunch time back!
+                                Or if you are going on vacation or have other animals that need attention, we're there
+                                for them, for you!
+                            </p>
+
+                            <!-- Certifications Section -->
+                            <div class="bg-gce-light-gray p-6 rounded-lg">
+                                <div class="flex items-center mb-4">
+                                    <img src="images/heart.png" alt="Heart" class="w-6 h-6 mr-2" />
+                                    <h3 class="text-xl font-soolidium text-gce-gray">Our Credentials</h3>
+                                </div>
+                                <p class="text-gce-gray mb-4">
+                                    We are fully insured and bonded, proud members of
+                                    <a href="http://www.petsit.com/" target="_blank"
+                                        class="text-gce-light-blue hover:underline font-semibold">Pet Sitters
+                                        International</a متعلقه>, and Certified Professional Pet Sitters.
+                                </p>
+
+                                <div class="flex flex-wrap gap-6 items-center pt-2">
+                                    <a href="http://www.petsit.com" target="_blank">
+                                        <img src="images/psi-member.png" alt="Pet Sitters International Member"
+                                            class="h-20 w-auto" />
+                                    </a>
+                                    <a href="http://www.petsit.com" target="_blank">
+                                        <img src="images/cpps-logo.png" alt="Certified Professional Pet Sitter"
+                                            class="h-20 w-auto" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Placeholder - will be loaded by JavaScript -->
+    <div id="footer-placeholder"></div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
